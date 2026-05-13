@@ -1,0 +1,30 @@
+     Epoch   gpu_mem       box       obj       cls     total    labels  img_size
+     95/99     5.95G   0.01113  0.005995 9.546e-05   0.01722       153       640: 100%|████████████████████████████████████| 1725/1725 [14:46<00:00,  1.95it/s]
+               Class      Images      Labels           P           R      mAP@.5  mAP@.5:.95: 100%|████████████████████████████| 29/29 [00:07<00:00,  3.93it/s]
+                 all         455        2944       0.937       0.965       0.972       0.847
+
+     Epoch   gpu_mem       box       obj       cls     total    labels  img_size
+     96/99     5.95G   0.01105  0.006035 8.745e-05   0.01717        98       640: 100%|████████████████████████████████████| 1725/1725 [14:41<00:00,  1.96it/s]
+               Class      Images      Labels           P           R      mAP@.5  mAP@.5:.95: 100%|████████████████████████████| 29/29 [00:07<00:00,  4.09it/s]
+                 all         455        2944       0.937       0.965       0.972       0.847
+
+     Epoch   gpu_mem       box       obj       cls     total    labels  img_size
+     97/99     5.95G   0.01099  0.005908 8.278e-05   0.01698        72       640: 100%|████████████████████████████████████| 1725/1725 [14:40<00:00,  1.96it/s]
+               Class      Images      Labels           P           R      mAP@.5  mAP@.5:.95: 100%|████████████████████████████| 29/29 [00:07<00:00,  4.06it/s] 
+                 all         455        2944       0.937       0.963       0.972       0.847
+
+     Epoch   gpu_mem       box       obj       cls     total    labels  img_size
+     98/99     5.95G   0.01099  0.005953 8.292e-05   0.01703       112       640: 100%|████████████████████████████████████| 1725/1725 [14:36<00:00,  1.97it/s] 
+               Class      Images      Labels           P           R      mAP@.5  mAP@.5:.95: 100%|████████████████████████████| 29/29 [00:06<00:00,  4.14it/s] 
+                 all         455        2944       0.937       0.963       0.972       0.847
+
+     Epoch   gpu_mem       box       obj       cls     total    labels  img_size
+     99/99     5.95G   0.01096  0.005987 8.666e-05   0.01703       218       640: 100%|████████████████████████████████████| 1725/1725 [14:36<00:00,  1.97it/s] 
+               Class      Images      Labels           P           R      mAP@.5  mAP@.5:.95: 100%|████████████████████████████| 29/29 [00:08<00:00,  3.49it/s] 
+                 all         455        2944       0.937       0.964       0.972       0.847
+            Accident         455         520       0.964       0.979       0.985       0.878
+              Normal         455        2424        0.91       0.949       0.959       0.815
+100 epochs completed in 24.306 hours.
+
+Optimizer stripped from runs\train\yolov7-custom15\weights\last.pt, 74.8MB
+Optimizer stripped from runs\train\yolov7-custom15\weights\best.pt, 74.8MB

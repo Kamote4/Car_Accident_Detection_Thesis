@@ -1,0 +1,202 @@
+=== POSITIVE VIDEO RESULTS ===
+2025-09-11 05:04:06
+
+🎥 Video: 1.1
+   • FPS: 30.00
+   • Duration: 26.60 sec (0.44 min)
+   • Total Frames: 798
+   • Extracted Images: 160
+----------------------------------------
+🎥 Video: 1
+   • FPS: 30.00
+   • Duration: 39.53 sec (0.66 min)
+   • Total Frames: 1186
+   • Extracted Images: 238
+----------------------------------------
+🎥 Video: 11
+   • FPS: 30.00
+   • Duration: 16.87 sec (0.28 min)
+   • Total Frames: 506
+   • Extracted Images: 102
+----------------------------------------
+🎥 Video: 12
+   • FPS: 30.00
+   • Duration: 56.00 sec (0.93 min)
+   • Total Frames: 1680
+   • Extracted Images: 336
+----------------------------------------
+🎥 Video: 13 - goods
+   • FPS: 30.00
+   • Duration: 59.10 sec (0.98 min)
+   • Total Frames: 1773
+   • Extracted Images: 355
+----------------------------------------
+🎥 Video: 14
+   • FPS: 30.00
+   • Duration: 80.40 sec (1.34 min)
+   • Total Frames: 2412
+   • Extracted Images: 483
+----------------------------------------
+🎥 Video: 15
+   • FPS: 30.00
+   • Duration: 41.13 sec (0.69 min)
+   • Total Frames: 1234
+   • Extracted Images: 247
+----------------------------------------
+🎥 Video: 16
+   • FPS: 30.00
+   • Duration: 145.23 sec (2.42 min)
+   • Total Frames: 4357
+   • Extracted Images: 872
+----------------------------------------
+🎥 Video: 18
+   • FPS: 30.00
+   • Duration: 28.07 sec (0.47 min)
+   • Total Frames: 842
+   • Extracted Images: 169
+----------------------------------------
+🎥 Video: 19
+   • FPS: 25.00
+   • Duration: 60.40 sec (1.01 min)
+   • Total Frames: 1510
+   • Extracted Images: 302
+----------------------------------------
+🎥 Video: 2
+   • FPS: 30.00
+   • Duration: 20.17 sec (0.34 min)
+   • Total Frames: 605
+   • Extracted Images: 121
+----------------------------------------
+🎥 Video: 21
+   • FPS: 30.00
+   • Duration: 20.60 sec (0.34 min)
+   • Total Frames: 618
+   • Extracted Images: 124
+----------------------------------------
+🎥 Video: 22
+   • FPS: 30.00
+   • Duration: 7.00 sec (0.12 min)
+   • Total Frames: 210
+   • Extracted Images: 42
+----------------------------------------
+🎥 Video: 29
+   • FPS: 30.00
+   • Duration: 18.13 sec (0.30 min)
+   • Total Frames: 544
+   • Extracted Images: 109
+----------------------------------------
+🎥 Video: 3
+   • FPS: 30.00
+   • Duration: 23.70 sec (0.39 min)
+   • Total Frames: 711
+   • Extracted Images: 143
+----------------------------------------
+🎥 Video: 30
+   • FPS: 30.00
+   • Duration: 5.60 sec (0.09 min)
+   • Total Frames: 168
+   • Extracted Images: 34
+----------------------------------------
+🎥 Video: 31
+   • FPS: 30.00
+   • Duration: 63.43 sec (1.06 min)
+   • Total Frames: 1903
+   • Extracted Images: 381
+----------------------------------------
+🎥 Video: 32
+   • FPS: 30.00
+   • Duration: 21.83 sec (0.36 min)
+   • Total Frames: 655
+   • Extracted Images: 131
+----------------------------------------
+🎥 Video: 33
+   • FPS: 30.00
+   • Duration: 15.77 sec (0.26 min)
+   • Total Frames: 473
+   • Extracted Images: 95
+----------------------------------------
+🎥 Video: 34
+   • FPS: 30.00
+   • Duration: 12.60 sec (0.21 min)
+   • Total Frames: 378
+   • Extracted Images: 76
+----------------------------------------
+🎥 Video: 38
+   • FPS: 30.00
+   • Duration: 5.53 sec (0.09 min)
+   • Total Frames: 166
+   • Extracted Images: 34
+----------------------------------------
+🎥 Video: 40 - only video with multiple and snow
+   • FPS: 30.00
+   • Duration: 15.97 sec (0.27 min)
+   • Total Frames: 479
+   • Extracted Images: 96
+----------------------------------------
+🎥 Video: 42
+   • FPS: 30.00
+   • Duration: 10.40 sec (0.17 min)
+   • Total Frames: 312
+   • Extracted Images: 63
+----------------------------------------
+🎥 Video: 43
+   • FPS: 30.00
+   • Duration: 5.53 sec (0.09 min)
+   • Total Frames: 166
+   • Extracted Images: 34
+----------------------------------------
+🎥 Video: 44
+   • FPS: 30.00
+   • Duration: 15.43 sec (0.26 min)
+   • Total Frames: 463
+   • Extracted Images: 93
+----------------------------------------
+🎥 Video: 45
+   • FPS: 30.00
+   • Duration: 13.93 sec (0.23 min)
+   • Total Frames: 418
+   • Extracted Images: 84
+----------------------------------------
+🎥 Video: 46
+   • FPS: 30.00
+   • Duration: 36.57 sec (0.61 min)
+   • Total Frames: 1097
+   • Extracted Images: 220
+----------------------------------------
+🎥 Video: 47
+   • FPS: 30.00
+   • Duration: 8.47 sec (0.14 min)
+   • Total Frames: 254
+   • Extracted Images: 51
+----------------------------------------
+🎥 Video: 50
+   • FPS: 30.00
+   • Duration: 10.50 sec (0.17 min)
+   • Total Frames: 315
+   • Extracted Images: 63
+----------------------------------------
+🎥 Video: 51
+   • FPS: 30.00
+   • Duration: 33.47 sec (0.56 min)
+   • Total Frames: 1004
+   • Extracted Images: 201
+----------------------------------------
+🎥 Video: 52
+   • FPS: 30.00
+   • Duration: 30.60 sec (0.51 min)
+   • Total Frames: 918
+   • Extracted Images: 184
+----------------------------------------
+🎥 Video: 53
+   • FPS: 30.00
+   • Duration: 13.13 sec (0.22 min)
+   • Total Frames: 394
+   • Extracted Images: 79
+----------------------------------------
+
+============================================================
+📊 FINAL POSITIVE DATASET SUMMARY
+   • Total Positive Images: 5722
+   • Total Positive Video Duration: 961.70 sec (16.03 min)
+============================================================
+

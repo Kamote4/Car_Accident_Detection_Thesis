@@ -1,0 +1,11 @@
+# Ultralytics YOLO 🚀, AGPL-3.0 license
+# Default ByteTrack tracker settings for YOLOv8
+
+tracker_type: bytetrack  # tracker type, ['botsort', 'bytetrack']
+
+# ByteTrack
+track_high_thresh: 0.50  # threshold for the first association
+track_low_thresh: 0.10  # threshold for the second association
+new_track_thresh: 0.60  # threshold for init new track if the detection does not match any tracks
+track_buffer: 120  # buffer to calculate the time when to remove tracks, increase this value if cars are occluded for long periods
+match_thresh: 0.80  # threshold for matching tracks

@@ -1,0 +1,12 @@
+=== FINAL DATASET SUMMARY ===
+Generated on: 2025-09-11 05:08:33
+
+============================================================
+📊 FINAL DATASET SUMMARY
+   • Total Negative Images: 7249
+   • Total Positive Images: 5722
+   • TOTAL IMAGES: 12971
+   • Total Negative Video Duration: 1208.18 sec (20.14 min)
+   • Total Positive Video Duration: 961.70 sec (16.03 min)
+   • TOTAL DURATION: 2169.88 sec (36.16 min)
+============================================================

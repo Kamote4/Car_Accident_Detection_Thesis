@@ -1,0 +1,27 @@
+Total number of unique images in the dataset: 14649
+
+--- Dataset Analysis ---
+
+Class: car_headon
+  - Total Instances (Bounding Boxes): 11400
+  - Number of Unique Images: 8431
+
+Class: car_normal
+  - Total Instances (Bounding Boxes): 70206
+  - Number of Unique Images: 11818
+
+Class: car_rearend
+  - Total Instances (Bounding Boxes): 715
+  - Number of Unique Images: 616
+
+Class: car_rollover
+  - Total Instances (Bounding Boxes): 1117
+  - Number of Unique Images: 1112
+
+Class: car_side
+  - Total Instances (Bounding Boxes): 3379
+  - Number of Unique Images: 3332
+
+--- Summary ---
+
+Total Positive (Accident) Instances: 16611

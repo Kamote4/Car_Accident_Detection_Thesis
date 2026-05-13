@@ -1,0 +1,45 @@
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+     95/100      3.31G     0.6387     0.3328     0.8447         23        640: 100% ━━━━━━━━━━━━ 863/863 5.9it/s 2:27
+                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 15/15 5.0it/s 3.0s
+                   all        455       2944      0.936      0.932      0.967      0.826
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+     96/100      3.31G     0.6342     0.3307     0.8438         26        640: 100% ━━━━━━━━━━━━ 863/863 5.8it/s 2:30
+                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 15/15 5.2it/s 2.9s
+                   all        455       2944      0.937      0.932      0.967      0.826
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+     97/100      3.31G     0.6303     0.3273     0.8437         32        640: 100% ━━━━━━━━━━━━ 863/863 5.8it/s 2:29
+                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 15/15 4.6it/s 3.3s
+                   all        455       2944      0.938      0.934      0.967      0.826
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+     98/100      3.31G     0.6271     0.3258     0.8417         41        640: 100% ━━━━━━━━━━━━ 863/863 5.8it/s 2:28
+                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 15/15 4.8it/s 3.1s
+                   all        455       2944      0.935      0.936      0.968      0.827
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+     99/100      3.31G     0.6245     0.3237     0.8421         59        640: 100% ━━━━━━━━━━━━ 863/863 5.8it/s 2:28
+                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 15/15 5.0it/s 3.0s
+                   all        455       2944      0.935      0.937      0.968      0.827
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+    100/100      3.31G     0.6201      0.322     0.8416         34        640: 100% ━━━━━━━━━━━━ 863/863 5.8it/s 2:29
+                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 15/15 5.2it/s 2.9s
+                   all        455       2944      0.935      0.937      0.967      0.827
+
+100 epochs completed in 6.296 hours.
+Optimizer stripped from D:\Test_Thesis_Project\runs\detect\yolov8n_binary3\weights\last.pt, 6.2MB
+Optimizer stripped from D:\Test_Thesis_Project\runs\detect\yolov8n_binary3\weights\best.pt, 6.2MB
+
+Validating D:\Test_Thesis_Project\runs\detect\yolov8n_binary3\weights\best.pt...
+Ultralytics 8.3.203  Python-3.11.4 torch-2.5.1+cu121 CUDA:0 (NVIDIA GeForce RTX 3070 Laptop GPU, 8192MiB)
+Model summary (fused): 72 layers, 3,006,038 parameters, 0 gradients, 8.1 GFLOPs
+                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 15/15 3.6it/s 4.1s
+                   all        455       2944      0.935      0.937      0.968      0.827
+              Accident        269        520      0.962      0.973      0.983      0.885
+                Normal        347       2424      0.908      0.901      0.952       0.77
+Speed: 0.2ms preprocess, 1.6ms inference, 0.0ms loss, 2.8ms postprocess per image
+Results saved to D:\Test_Thesis_Project\runs\detect\yolov8n_binary3
+--- Training Complete ---
+Results saved to the 'runs/detect/yolov8n_binary' directory.

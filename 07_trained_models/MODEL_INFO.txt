@@ -1,0 +1,18 @@
+TRAINED MODELS — Accident Detection Thesis
+==========================================
+All models trained on: Accident-detection-model v13 (Roboflow)
+Dataset: 12,971 images | 5 classes: car_normal, car_headon, car_side, car_rearend, car_rollover
+Training: 100 epochs, 640x640, batch=16, GPU (RTX 3070)
+
+Model              | Size  | Best mAP@.5 | Best mAP@.5:.95 | Best F1  | Best Epoch (mAP@.5)
+-------------------|-------|-------------|-----------------|----------|--------------------
+yolov8n_v3         |  6 MB |      0.9613 |          0.8264 |   0.9276 | 54
+yolov8s_v3         | 22 MB |      0.9713 |          0.8583 |   0.9356 | 54
+yolov8m_v3         | 50 MB |      0.9660 |          0.8685 |   0.9332 | 33
+yolov7_custom15    | 72 MB |      0.9785 |          0.8474 |   0.9507 | 21
+
+Notes:
+- yolov8m_v3 is the model used in the final GUI system (gui_app.exe)
+- yolov8n_v3 / yolov8s_v3 / yolov8m_v3 were trained as a consistent comparison set
+- yolov7_custom15 is run #15 of YOLOv7 training (custom2, custom4, custom12 were earlier runs)
+- These .pt files are gitignored — store/share via Google Drive, release assets, or similar

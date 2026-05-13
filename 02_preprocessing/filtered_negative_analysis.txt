@@ -1,0 +1,12 @@
+--- Filtered Negative Dataset Analysis ---
+
+Filters Applied:
+  - Max Instances per Image: 4
+  - Min Bounding Box Area: 0.002 (normalized)
+  - Preservation Keyword: 'negative' (case-insensitive)
+
+--- Results ---
+
+Total number of selected images: 7959
+  - Images preserved by keyword: 290
+Total number of selected 'car_normal' instances: 20792

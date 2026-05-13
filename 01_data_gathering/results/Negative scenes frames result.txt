@@ -1,0 +1,34 @@
+=== NEGATIVE VIDEO RESULTS ===
+Generated on: 2025-09-11 04:57:20
+
+🎥 Video: Ola_negative_1
+   • FPS: 29.99
+   • Duration: 302.19 sec (5.04 min)
+   • Total Frames: 9064
+   • Extracted Images: 1813
+----------------------------------------
+🎥 Video: Ola_negative_2
+   • FPS: 29.99
+   • Duration: 302.36 sec (5.04 min)
+   • Total Frames: 9069
+   • Extracted Images: 1814
+----------------------------------------
+🎥 Video: Ola_negative_3
+   • FPS: 29.99
+   • Duration: 301.14 sec (5.02 min)
+   • Total Frames: 9031
+   • Extracted Images: 1807
+----------------------------------------
+🎥 Video: Ola_negative_4
+   • FPS: 29.99
+   • Duration: 302.49 sec (5.04 min)
+   • Total Frames: 9073
+   • Extracted Images: 1815
+----------------------------------------
+
+============================================================
+📊 FINAL NEGATIVE DATASET SUMMARY
+   • Total Negative Images: 7249
+   • Total Negative Video Duration: 1208.18 sec (20.14 min)
+============================================================
+
